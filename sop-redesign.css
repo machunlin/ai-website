@@ -1,0 +1,36 @@
+/* Laboratory SOP microsite — aligned navigation and interaction polish */
+.sop-microsite .nav {
+  height: 76px !important;
+  background: rgba(255,255,255,.93) !important;
+  border-bottom: 1px solid #e2eaf3 !important;
+  box-shadow: 0 4px 24px rgba(16,35,63,.045) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+}
+.sop-microsite .nav-logo { color: #10233f !important; font-size: 14px !important; }
+.sop-microsite .nav-logo-icon { background: #0b1e36 !important; box-shadow: none !important; }
+.sop-microsite .nav-links a { color: #5e7088 !important; border-radius: 7px !important; }
+.sop-microsite .nav-links a:hover,
+.sop-microsite .nav-links a.active { color: #1e62b2 !important; background: #edf4fc !important; }
+.sop-microsite .nav-links a.active::after { background: #3183d7 !important; box-shadow: none !important; }
+.sop-microsite .nav .nav-cta {
+  padding: 10px 19px !important; border: 0 !important; border-radius: 8px !important;
+  color: #fff !important; background: linear-gradient(115deg,#2868c7,#238fae) !important;
+  box-shadow: 0 10px 24px rgba(40,104,199,.2) !important;
+}
+.sop-microsite .nav-toggle span { background: #10233f !important; }
+.sop-microsite .nav-mobile {
+  top: 76px !important; background: rgba(255,255,255,.98) !important;
+  border-bottom: 1px solid #e2eaf3 !important; box-shadow: 0 18px 36px rgba(16,35,63,.12) !important;
+}
+.sop-microsite .nav-mobile a { color: #425873 !important; }
+.sop-microsite .nav-mobile a:hover { color: #1e62b2 !important; background: #eef5fd !important; }
+@media (max-width: 600px) {
+  .sop-microsite .nav { height: 64px !important; }
+  .sop-microsite .nav-mobile { top: 64px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sop-microsite *, .sop-microsite *::before, .sop-microsite *::after {
+    animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; scroll-behavior: auto !important;
+  }
+}
