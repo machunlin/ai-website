@@ -393,3 +393,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #4b9be8; outline-offs
   [data-spotlight]::before { display: none; }
   .compare-card.new::after { display: none; }
 }
+
+/* Keep card content above the decorative border beam layer. */
+.compare-card.new > * { position: relative; z-index: 1; }
