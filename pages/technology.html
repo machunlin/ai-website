@@ -13,6 +13,7 @@
 <meta name="robots" content="index,follow">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../redesign.css">
+<link rel="stylesheet" href="../liquid-glass.css">
 <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
 </head>
 <body data-page="technology">
@@ -62,23 +63,23 @@
     <div class="section-head reveal">
       <span class="section-eyebrow">技术亮点</span>
       <h2 class="section-title">六大核心技术</h2>
-      <p class="section-sub">每一项技术都经过实战验证，支撑十二大场景的规模化落地</p>
+      <p class="section-sub">围绕边缘推理、多模态感知、智能体编排与业务联动，支撑十二大核心场景</p>
     </div>
     <div class="tech-grid reveal-stagger">
       <div class="tech-card">
         <div class="tech-card-icon" style="background:rgba(99,179,237,.12);border:1px solid rgba(99,179,237,.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--blue-400)"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
         <h4>边缘 AI 推理</h4>
-        <p>基于 RK3588 等边缘芯片本地推理，延迟 &lt; 3 秒，无需云端往返，断网可持续工作</p>
+        <p>基于 RK3588 边缘节点进行本地推理，减少视频数据云端往返；网络异常时可按边缘侧缓存与队列机制处理</p>
       </div>
       <div class="tech-card">
         <div class="tech-card-icon" style="background:rgba(6,182,212,.12);border:1px solid rgba(6,182,212,.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--cyan-300)"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 10v6m11-11h-6m-10 0H1m17.07-7.07l-4.24 4.24m-5.66 5.66l-4.24 4.24m0-15.56l4.24 4.24m5.66 5.66l4.24 4.24"/></svg></div>
         <h4>多模态融合</h4>
-        <p>视频画面 + IoT 传感器 + 业务系统数据交叉验证，误报率降低 80%+</p>
+        <p>视频画面 + IoT 传感器 + 业务系统数据交叉验证，多模态交叉验证，降低单一视觉判断带来的误报</p>
       </div>
       <div class="tech-card">
         <div class="tech-card-icon" style="background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--violet-400)"><path d="M9 11H5a2 2 0 0 0-2 2v7h6V11z"/><path d="M15 7h-4a2 2 0 0 0-2 2v11h6V7z"/><path d="M21 3h-4a2 2 0 0 0-2 2v15h6V3z"/></svg></div>
         <h4>行为理解引擎</h4>
-        <p>超越单帧检测，基于时序行为序列理解复杂动作，跌倒检测准确率 95%</p>
+        <p>超越单帧检测，基于时序行为序列理解复杂动作，跌倒行为识别与风险分级</p>
       </div>
       <div class="tech-card">
         <div class="tech-card-icon" style="background:rgba(99,179,237,.12);border:1px solid rgba(99,179,237,.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--cyan-300)"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
@@ -109,14 +110,14 @@
     </div>
     <div class="reveal" style="overflow-x:auto">
       <table class="tech-ai-table">
-        <thead><tr><th>能力维度</th><th>检测项</th><th>准确率</th><th>延迟</th></tr></thead>
+        <thead><tr><th>能力维度</th><th>典型检测与分析内容</th><th>业务应用</th></tr></thead>
         <tbody>
-          <tr><td>人员行为</td><td>入侵、打架、跌倒、徘徊、聚集</td><td>95%+</td><td>&lt; 2s</td></tr>
-          <tr><td>PPE 合规</td><td>安全帽、反光衣、防护服、手套等</td><td>98%+</td><td>&lt; 1s</td></tr>
-          <tr><td>设备状态</td><td>异常振动、漏液、冒烟、火花</td><td>93%+</td><td>&lt; 3s</td></tr>
-          <tr><td>环境安全</td><td>消防通道占用、烟火、积水</td><td>96%+</td><td>&lt; 2s</td></tr>
-          <tr><td>工业质检</td><td>外观缺陷、装配校验、OCR 识别</td><td>99.5%+</td><td>&lt; 0.5s</td></tr>
-          <tr><td>行为分析</td><td>饮食、活动量、睡眠、异常行为</td><td>90%+</td><td>实时</td></tr>
+          <tr><td>人员行为</td><td>入侵、越界、打架、跌倒、徘徊、聚集、异常静止</td><td>人员安全、校园安全、老人照护</td></tr>
+          <tr><td>PPE 与作业合规</td><td>安全帽、反光衣、防护服、安全带、危险区域与高危作业</td><td>工业安全、实验室 SOP</td></tr>
+          <tr><td>设备与环境</td><td>漏液、冒烟、明火、异常状态、消防通道占用</td><td>设备运维、消防安全、园区管理</td></tr>
+          <tr><td>工业质量</td><td>外观缺陷、装配校验、包装检测、OCR、尺寸与位置检测</td><td>制造业、食品、电子与包装</td></tr>
+          <tr><td>仓储物流</td><td>货物、货架、叉车、通道、人员与库位异常</td><td>仓储安全、WMS 联动</td></tr>
+          <tr><td>多模态分析</td><td>视频画面、IoT 传感器与业务系统信息交叉验证</td><td>风险判断、异常分析与联动处置</td></tr>
         </tbody>
       </table>
     </div>
@@ -147,9 +148,9 @@
     <div class="adv-cards reveal-stagger">
       <div class="adv-card"><div class="adv-card-num">12</div><h4>行业方案</h4><p>开箱即用</p></div>
       <div class="adv-card"><div class="adv-card-num">&lt;3s</div><h4>告警延迟</h4><p>边缘推理</p></div>
-      <div class="adv-card"><div class="adv-card-num">80%+</div><h4>误报降低</h4><p>多模态融合</p></div>
-      <div class="adv-card"><div class="adv-card-num">95%</div><h4>跌倒检测</h4><p>准确率</p></div>
-      <div class="adv-card"><div class="adv-card-num">99.5%</div><h4>质检准确率</h4><p>漏检 &lt; 0.1%</p></div>
+      <div class="adv-card"><div class="adv-card-num">4 层</div><h4>智能体架构</h4><p>感知、理解、决策、执行</p></div>
+      <div class="adv-card"><div class="adv-card-num">云 + 边</div><h4>协同部署</h4><p>云端训练、边缘推理</p></div>
+      <div class="adv-card"><div class="adv-card-num">MCP</div><h4>工具连接</h4><p>Agent 对接业务系统</p></div>
     </div>
   </div>
 </section>

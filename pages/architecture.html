@@ -13,6 +13,7 @@
 <meta name="robots" content="index,follow">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../redesign.css">
+<link rel="stylesheet" href="../liquid-glass.css">
 <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
 </head>
 <body data-page="architecture">
@@ -97,6 +98,39 @@
         反馈优化：执行结果回流，持续优化感知与决策模型
       </div>
     </div>
+  </div>
+</section>
+
+
+<!-- ===== Cloud Edge Architecture ===== -->
+<section class="section cloud-edge-section" id="cloud-edge">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">CLOUD + EDGE</span>
+      <h2 class="section-title">云端训练，边缘实时推理</h2>
+      <p class="section-sub">训练与推理解耦，边缘节点负责视频接入和本地推理，云端负责模型、业务与平台管理。</p>
+    </div>
+    <div class="cloud-edge-map reveal">
+      <div class="cloud-edge-cloud">
+        <div class="cloud-edge-label"><span>01</span> 云端平台</div>
+        <div class="cloud-edge-nodes">
+          <div><b>模型训练与管理</b><small>YOLO11 训练 · 模型版本化</small></div>
+          <div><b>业务与智能体服务</b><small>事件管理 · Agent · MCP Server</small></div>
+          <div><b>平台基础设施</b><small>MySQL · Redis · MinIO · Kafka</small></div>
+        </div>
+      </div>
+      <div class="cloud-edge-connector"><span>模型下发 / 事件上报 / 设备管理</span><i></i></div>
+      <div class="cloud-edge-edge">
+        <div class="cloud-edge-label"><span>02</span> RK3588 边缘节点</div>
+        <div class="cloud-edge-nodes">
+          <div><b>视频采集</b><small>RTSP · GStreamer · MediaMTX</small></div>
+          <div><b>AI 推理</b><small>Go · cgo · RKNN Runtime · NPU</small></div>
+          <div><b>事件处理</b><small>规则判断 · 本地缓存 · MQTT</small></div>
+        </div>
+      </div>
+      <div class="cloud-edge-camera"><span>03</span><b>现场摄像头与 IoT 设备</b><small>视频流、传感器与现场设备状态</small></div>
+    </div>
+    <p class="cloud-edge-note">架构说明依据平台详细设计方案 V4.0；边缘推理采用 Go + cgo 薄封装 RKNN，视频管道由 GStreamer 管理。</p>
   </div>
 </section>
 
