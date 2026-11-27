@@ -34,3 +34,121 @@
     transition-duration: .01ms !important; scroll-behavior: auto !important;
   }
 }
+
+
+/* Bright Liquid Glass theme for the laboratory SOP extension page */
+.sop-microsite{
+  --bg:#f5f9ff;
+  --bg2:#edf5ff;
+  --card:rgba(255,255,255,.76);
+  --line:rgba(132,164,202,.24);
+  --text:#172b45;
+  --muted:#637892;
+  --cyan:#1677ef;
+  --cyan2:#69b8f4;
+  --green:#159b70;
+  --amber:#b7791f;
+  --red:#d94a62;
+  color:var(--text);
+  background:
+    radial-gradient(ellipse at 12% 10%,rgba(106,190,255,.18),transparent 34%),
+    radial-gradient(ellipse at 88% 38%,rgba(181,178,255,.14),transparent 32%),
+    #f5f9ff;
+}
+.sop-microsite .hero{background:#edf5ff}
+.sop-microsite .hero:after{
+  background:
+    linear-gradient(90deg,rgba(245,249,255,.97),rgba(245,249,255,.86) 48%,rgba(245,249,255,.3)),
+    linear-gradient(0deg,rgba(245,249,255,.82),transparent 58%);
+}
+.sop-microsite .hero h1,
+.sop-microsite .challenge-card h3,
+.sop-microsite .step h3,
+.sop-microsite .capability-copy h3,
+.sop-microsite .capability-hero h3,
+.sop-microsite .sop-heading,
+.sop-microsite .trace-workflow-title{color:#172b45}
+.sop-microsite .hero p,
+.sop-microsite .hero-points,
+.sop-microsite .checklist li,
+.sop-microsite .solution-foot,
+.sop-microsite .cta p{color:#526983}
+.sop-microsite .crumb{color:#71849b}
+.sop-microsite .grad{
+  background:linear-gradient(90deg,#176de0,#37a9ec);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.sop-microsite .section-dark{
+  background:linear-gradient(145deg,#f2f7ff,#eaf3ff);
+}
+.sop-microsite .pain,
+.sop-microsite .step,
+.sop-microsite .capability-row,
+.sop-microsite .capability-panel,
+.sop-microsite .timeline,
+.sop-microsite .alert,
+.sop-microsite .architecture-visual,
+.sop-microsite .tech .layer,
+.sop-microsite .scene-card,
+.sop-microsite .challenge-card,
+.sop-microsite .flow-node{
+  color:#263c57;
+  background:rgba(255,255,255,.72);
+  border-color:rgba(137,169,207,.28);
+  box-shadow:0 16px 42px rgba(60,105,157,.08),inset 0 1px rgba(255,255,255,.9);
+  backdrop-filter:blur(18px) saturate(145%);
+  -webkit-backdrop-filter:blur(18px) saturate(145%);
+}
+.sop-microsite .capability-visual,
+.sop-microsite .capability-hero .capability-visual,
+.sop-microsite .monitor-visual{
+  background:linear-gradient(145deg,#edf5ff,#e5f0ff);
+  border-color:rgba(137,169,207,.3);
+}
+.sop-microsite .capability-hero{
+  background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(235,245,255,.78));
+  border-color:rgba(130,171,218,.34);
+  box-shadow:0 22px 58px rgba(60,105,157,.1);
+}
+.sop-microsite .capability-copy p,
+.sop-microsite .capability-hero>p,
+.sop-microsite .challenge-card p,
+.sop-microsite .step p,
+.sop-microsite .scene-card p,
+.sop-microsite .t-row small,
+.sop-microsite .alert small{color:#637892}
+.sop-microsite .capability-tags span{
+  color:#32638f;
+  border-color:rgba(56,139,211,.22);
+  background:rgba(224,241,255,.7);
+}
+.sop-microsite .overlay-card{
+  color:#203751;
+  background:rgba(255,255,255,.88);
+  border-color:rgba(89,151,213,.3);
+  box-shadow:0 16px 40px rgba(47,93,145,.12);
+}
+.sop-microsite .overlay-label{
+  color:#fff;
+  background:rgba(23,53,86,.76);
+}
+.sop-microsite .cta{
+  color:#17314f;
+  background:linear-gradient(110deg,rgba(218,239,255,.96),rgba(232,234,255,.92));
+  border-color:rgba(111,164,220,.3);
+  box-shadow:0 20px 52px rgba(66,113,171,.1);
+}
+.sop-microsite .cta h2,
+.sop-microsite .cta h3{color:#17314f}
+.sop-microsite .footer{color:#71849b;border-color:rgba(132,164,202,.24)}
+.sop-microsite .disclaimer{color:#71849b;border-color:rgba(132,164,202,.24)}
+.sop-microsite .btn.ghost{color:#24527e;border-color:rgba(73,132,193,.32)}
+.sop-microsite .flow-line{background:linear-gradient(90deg,rgba(22,119,239,.15),#4b9ce8,rgba(22,119,239,.15))}
+.sop-microsite .flow-line:after{border-color:#4b9ce8}
+.sop-microsite .solution-foot span{box-shadow:0 0 12px rgba(21,155,112,.28)}
+@media(max-width:760px){
+  .sop-microsite .hero{min-height:640px}
+  .sop-microsite .capability-visual,.sop-microsite .monitor-visual{min-height:260px}
+}
